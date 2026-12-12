@@ -9,7 +9,7 @@ Use this for a new project even if it has no task list, named assistants, chats,
 
 ## Find where it belongs
 
-1. Use the project explicitly named, then the active project or workspace established by the conversation. Check its brief, project instructions, and known docs location for an existing canonical registry. Reuse it if found. Otherwise create `Assistant_Registry.md` in the active project root (or its established docs location). An unambiguous current project does not require the user to type an absolute path.
+1. Use the current project folder, as identified by the active project or the user's explicit selection. For a new registry, create `Assistant_Registry.md` directly in that folder, not in a docs subfolder or an enclosing repository. For updates, reuse the existing canonical registry if there is one. Resolve the folder from project context; do not ask the user for an exact path when the current project is clear.
 2. Respect any binding instruction requiring an explicit target path or prohibiting writes. If it blocks the write, first prepare the full registry and state the proposed path; ask only for the confirmation or input that is actually required. If there is no identifiable project or writable location, deliver the populated Markdown as an unsaved draft and identify the blocker. Never default to an unrelated project.
 
 ## Create the roster and choose settings
@@ -26,7 +26,7 @@ Use this for a new project even if it has no task list, named assistants, chats,
 
 ## Fresh-project example
 
-For “Create an Assistant Registry for this onboarding project” in an identified project with a brief but no assistants or file, create the registry at the project root rather than asking for a path or names. If the brief calls for an inventory and a policy review, the tasks should get different settings:
+For “Create an Assistant Registry for this onboarding project” in an identified project with a brief but no assistants or file, create the registry directly in the current project folder rather than asking for a path or names. If the brief calls for an inventory and a policy review, the tasks should get different settings:
 
 | Assistant | Chat | Assignment | Current Status |
 | --- | --- | --- | --- |
