@@ -1,18 +1,21 @@
-# Dot Skills
+# Agent Skills
 
-Reusable skills for working with ChatGPT Dot and Codex. These are separate from the Story Atlas plugin.
+Reusable [Agent Skills](https://agentskills.io/specification) for Dot, Codex, and other compatible agents. This repository is separate from the Story Atlas plugin.
 
-| Skill | What it does |
-| --- | --- |
-| [Side-Tab Review](.agents/skills/side-tab-review/SKILL.md) | Start reviewable work as a Dot task, keep follow-ups in the same task, and pause at review gates you set. |
-| [Task to Skill](.agents/skills/task-to-skill/SKILL.md) | Turn a completed workflow into a reusable skill when asked. |
+| Skill | Intended audience | What it does |
+| --- | --- | --- |
+| [Side-Tab Review](.agents/skills/side-tab-review/SKILL.md) | Dot | Start a reviewable task beside the Dot conversation and keep follow-ups in that same task. Requires Dot's side-tab support. |
+| [Task to Skill](.agents/skills/task-to-skill/SKILL.md) | Dot (also usable in Codex) | Turn a completed workflow or procedure into a reusable skill when explicitly asked. |
+| [Assistant Registry](.agents/skills/assistant-registry/SKILL.md) | Dot and any compatible agent | Create or maintain a project registry with verified ownership, model and effort, and completion status. No Dot-specific tools required. |
 
-## Use Side-Tab Review
+## Use the skills
 
-Open this repository in Codex to use the repository skill. For a personal Windows installation, copy the `side-tab-review` folder to your Codex personal skills folder (typically `$HOME/.codex/skills`). Keep `SKILL.md` in that folder. In Codex, you can invoke `$side-tab-review` explicitly, or ask Dot to use **Side-Tab Review** when starting work you want to review alongside the current conversation.
+- **Dot:** Ask for the skill by name, for example “Use Assistant Registry to create a registry for this project.” For locally installed skills, use the connected computer that has the skills installed. [Dot and connected computers](https://learn.chatgpt.com/docs/dots/computers-and-apps).
+- **ChatGPT desktop and Codex:** Open this checkout for repository-scoped discovery, or install the desired folder in your personal skills directory for use across projects. On Windows, this setup uses the Codex personal skills directory `$HOME/.codex/skills`; use the path supported by your installation. In ChatGPT desktop, look for the skill in the Skills panel or type `@` to select it. In Codex, type `$` or use `/skills`. If a new skill is not listed, restart the app. [Build skills](https://learn.chatgpt.com/docs/build-skills).
+- **Other agents:** Copy the complete skill directory from `.agents/skills/` into the location supported by your agent. Assistant Registry is portable; Side-Tab Review still requires Dot. A GitHub push does not install or sync skills to other clients or workspaces.
 
-The app provides the side-tab view. The skill guides task creation and follow-up; it does not move an existing standalone desktop chat, publish a share link, or broaden access. See [Build skills](https://learn.chatgpt.com/docs/build-skills) for skill discovery and [Dot tasks and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory) for local task access.
+If you cloned the repository before the rename, update the local remote:
 
-## Use Task to Skill
-
-Ask Dot: "Turn this task into a skill." In Codex, invoke $task-to-skill to capture a procedure. The skill distinguishes writing instructions from replaying the task or publishing the result.
+```sh
+git remote set-url origin https://github.com/az4mary/Agent_Skills.git
+```
