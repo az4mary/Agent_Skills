@@ -4,7 +4,7 @@ When work spans several agent chats, it's easy to lose who owns a task or repeat
 
 ## Current status
 
-Three skill source packages are checked in: Side-Tab Review, Task to Skill, and Assistant Registry. Their presence here does not verify installation, account-wide availability, or activation in a particular client. Side-Tab Review requires Dot; Assistant Registry has no Dot-specific dependency.
+Four skill source packages are checked in: Side-Tab Review, Task to Skill, Assistant Registry, and Agent Git Commit & Push. Their presence here does not verify installation, account-wide availability, or activation in a particular client. Side-Tab Review requires Dot; Assistant Registry and Agent Git Commit & Push have no Dot-specific dependency.
 
 ## Repository map
 
@@ -13,6 +13,7 @@ Three skill source packages are checked in: Side-Tab Review, Task to Skill, and 
 | [Side-Tab Review](.agents/skills/side-tab-review/SKILL.md) | Dot | Start a reviewable task beside the Dot conversation and keep follow-ups in that same task. Requires Dot's side-tab support. |
 | [Task to Skill](.agents/skills/task-to-skill/SKILL.md) | Dot (also usable in Codex) | Turn a completed workflow or procedure into a reusable skill when explicitly asked. |
 | [Assistant Registry](.agents/skills/assistant-registry/SKILL.md) | Dot and any compatible agent | Create or maintain a project registry with verified ownership, model and effort, and completion status. No Dot-specific tools required. |
+| [Agent Git Commit & Push](.agents/skills/agent-git-commit-push/SKILL.md) | Any agent with git access | Commit and push authorized changes using a per-commit agent identity and a `[<Agent Name>]` commit title, without changing git config. Draft. |
 
 ## Start here
 
