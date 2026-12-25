@@ -4,7 +4,7 @@ When work spans several agent chats, it's easy to lose who owns a task or repeat
 
 ## Current status
 
-Four skill source packages are checked in: Side-Tab Review, Task to Skill, Assistant Registry, and Agent Git Commit & Push. Their presence here does not verify installation, account-wide availability, or activation in a particular client. Side-Tab Review requires Dot; Assistant Registry and Agent Git Commit & Push have no Dot-specific dependency.
+Five skill source packages are checked in: Side-Tab Review, Task to Skill, Assistant Registry, Agent Git Commit & Push, and Google Vids Hub Access. Their presence here does not verify installation, account-wide availability, or activation in a particular client. Side-Tab Review requires Dot; Assistant Registry, Agent Git Commit & Push, and Google Vids Hub Access have no Dot-specific dependency (Google Vids Hub Access requires a local authenticated browser CDP daemon and Playwright).
 
 ## Repository map
 
@@ -14,6 +14,7 @@ Four skill source packages are checked in: Side-Tab Review, Task to Skill, Assis
 | [Task to Skill](.agents/skills/task-to-skill/SKILL.md) | Dot (also usable in Codex) | Turn a completed workflow or procedure into a reusable skill when explicitly asked. |
 | [Assistant Registry](.agents/skills/assistant-registry/SKILL.md) | Dot and any compatible agent | Create or maintain a project registry with verified ownership, model and effort, and completion status. No Dot-specific tools required. |
 | [Agent Git Commit & Push](.agents/skills/agent-git-commit-push/SKILL.md) | Any agent with git access | Commit and push authorized changes using a per-commit agent identity and a `[<Agent Name>]` commit title, without changing git config. Draft. |
+| [Google Vids Hub Access](.agents/skills/google-vids-hub-access/SKILL.md) | Any agent with local CDP + Playwright access | Connect to, verify editable readiness of, and cleanly close the live Google Vids web editor via the local browser CDP hub without using the built-in browser, extra plugins, or downloads. Draft. |
 
 ## Start here
 
