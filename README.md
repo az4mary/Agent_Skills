@@ -4,7 +4,7 @@ When work spans several agent chats, it's easy to lose who owns a task or repeat
 
 ## Current status
 
-Five skill source packages are checked in: Side-Tab Review, Task to Skill, Assistant Registry, Agent Git Commit & Push, and Google Vids Hub Access. Their presence here does not verify installation, account-wide availability, or activation in a particular client. Side-Tab Review requires Dot; Assistant Registry, Agent Git Commit & Push, and Google Vids Hub Access have no Dot-specific dependency (Google Vids Hub Access requires a local authenticated browser CDP daemon and Playwright).
+Six skill source packages are checked in: Side-Tab Review, Task to Skill, Assistant Registry, Agent Git Commit & Push, Google Vids Hub Access, and Gemini Web Deep Research. Their presence here does not verify installation, account-wide availability, or activation in a particular client. Side-Tab Review requires Dot; Assistant Registry, Agent Git Commit & Push, Google Vids Hub Access, and Gemini Web Deep Research have no Dot-specific dependency (Google Vids Hub Access requires a local authenticated browser CDP daemon and Playwright; Gemini Web Deep Research assumes an existing authenticated Gemini Web session).
 
 ## Repository map
 
@@ -15,6 +15,7 @@ Five skill source packages are checked in: Side-Tab Review, Task to Skill, Assis
 | [Assistant Registry](.agents/skills/assistant-registry/SKILL.md) | Dot and any compatible agent | Create or maintain a project registry with verified ownership, model and effort, and completion status. No Dot-specific tools required. |
 | [Agent Git Commit & Push](.agents/skills/agent-git-commit-push/SKILL.md) | Any agent with git access | Commit and push authorized changes using a per-commit agent identity and a `[<Agent Name>]` commit title, without changing git config. Draft. |
 | [Google Vids Hub Access](.agents/skills/google-vids-hub-access/SKILL.md) | Any agent with local CDP + Playwright access | Connect to, verify editable readiness of, and cleanly close the live Google Vids web editor via the local browser CDP hub without using the built-in browser, extra plugins, or downloads. Draft. |
+| [Gemini Web Deep Research](.agents/skills/gemini-web-deep-research/SKILL.md) | Any agent with an authenticated Gemini Web session | Run, review, monitor, cancel, and safely retry Deep Research tasks in Gemini Web (`gemini.google.com/app`) with explicit model/thinking checks, plan-review gating, and async waiting. Draft. |
 
 ## Start here
 
